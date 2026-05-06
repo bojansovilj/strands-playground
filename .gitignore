@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.envrc
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+#Critical: never commit your .env file.
+#Add a .env.example instead with empty values so future-you knows what env vars are needed.
